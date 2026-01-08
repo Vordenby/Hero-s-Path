@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "rusty_sword",
+      "name": "Ржавый меч",
+      "type": "weapon",
+      "rarity": "common",
+      "damage_bonus": 3,
+      "description": "Старый, но ещё острый клинок",
+      "sprite": "rusty_sword.png"
+    },
+    {
+      "id": "bone_charm",
+      "name": "Костяной амулет",
+      "type": "accessory",
+      "rarity": "uncommon",
+      "hp_bonus": 10,
+      "description": "Амулет из кости врага, даёт силы",
+      "sprite": "bone_charm.png"
+    },
+    {
+      "id": "ancient_ring",
+      "name": "Древнее кольцо",
+      "type": "accessory",
+      "rarity": "rare",
+      "defense_bonus": 3,
+      "exp_bonus": 0.2,
+      "description": "Магическое кольцо, повышает защиту и опыт",
+      "sprite": "ancient_ring.png"
+    }
+  ]
+}

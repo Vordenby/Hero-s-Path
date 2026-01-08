@@ -1,0 +1,23 @@
+{
+  "locations": [
+    {
+      "id": "graveyard",
+      "name": "Старое кладбище",
+      "description": "Забытое кладбище, тишина нарушается скрежетом костей",
+      "min_turns_before_exit": 5,
+      "base_change_location_chance": 0.15,
+
+      "enemies": [
+        { "id": "skeleton", "weight": 5 },
+        { "id": "zombie",   "weight": 3 },
+        { "id": "lich",     "weight": 1 }
+      ],
+
+      "loot_table": [
+        { "id": "rusty_sword",  "weight": 5 },
+        { "id": "bone_charm",   "weight": 3 },
+        { "id": "ancient_ring", "weight": 1 }
+      ]
+    }
+  ]
+}
